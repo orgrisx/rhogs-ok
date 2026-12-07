@@ -1,0 +1,6 @@
+{
+  "name": "Hogwarts: Realms of Magic",
+  "description": "An open-world 3D Wizarding World RPG featuring Hogwarts Castle, spellcasting, broomstick flight, and dynamic Gemini AI-powered NPCs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
